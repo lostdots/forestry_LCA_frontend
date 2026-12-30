@@ -1,0 +1,841 @@
+﻿use_case,distance_scenario,distance_scenario_id,pathway_id,pathway_variant,plotted_machine,source_machine_id,life_cycle_stage,allocation_share,emissions_kgco2e_per_m3
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,production,1.0,0.1306165536728158
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,maintenance,1.0,0.0665516919859747
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,wtt,1.0,0.29584883453909655
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,ttw,1.0,1.058388788351134
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,eol,1.0,-0.04524314976652465
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,production,1.0,0.1369494768958576
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,maintenance,1.0,0.15224204331067603
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,wtt,1.0,0.5204512282828281
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,ttw,1.0,1.861895943434343
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,eol,1.0,-0.05270060326229228
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,production,1.0,0.0902903328361092
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_trailer,production,1.0,0.18280017415620092
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,maintenance,1.0,0.036178649841369565
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,wtt,1.0,1.7246516107706142
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,ttw,1.0,6.169880410362479
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,eol,1.0,-0.033195752385066106
+Autonomous pathway,Short,short_distance,AP-H,High autonomy,Truck,truck_trailer,eol,1.0,-0.13360713365875196
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,production,1.0,0.14793656435275856
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,maintenance,1.0,0.0762576229343213
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,wtt,1.0,0.3217760859435005
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,ttw,1.0,1.1511426173190018
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,eol,1.0,-0.05185243149901248
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,production,1.0,0.1494694982696029
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,maintenance,1.0,0.15915439356180872
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,wtt,1.0,0.55718614200542
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,ttw,1.0,1.9933138037940379
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,eol,1.0,-0.05787790628004583
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,production,1.0,0.09434234161834258
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_trailer,production,1.0,0.18280017415620092
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,maintenance,1.0,0.0385905598307942
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,wtt,1.0,2.0920370288071695
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,ttw,1.0,7.484188807281986
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,eol,1.0,-0.03542123601081535
+Autonomous pathway,Short,short_distance,AP-L,Low autonomy,Truck,truck_trailer,eol,1.0,-0.13360713365875196
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,production,1.0,0.1414915124167345
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,maintenance,1.0,0.0727913673463976
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,wtt,1.0,0.3075178902675157
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,ttw,1.0,1.1001344243373097
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,eol,1.0,-0.04949405236971021
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,production,1.0,0.14606849464043387
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,maintenance,1.0,0.15731262228652754
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,wtt,1.0,0.5441452021164019
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,ttw,1.0,1.9466603005291
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,eol,1.0,-0.05649904156678062
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,production,1.0,0.09466430265901091
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_trailer,production,1.0,0.18280017415620092
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,maintenance,1.0,0.0385905598307942
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,wtt,1.0,1.895726257733831
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,ttw,1.0,6.781893936118212
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,eol,1.0,-0.035419564267763486
+Autonomous pathway,Short,short_distance,AP-P,Partly autonomous,Truck,truck_trailer,eol,1.0,-0.13360713365875196
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,production,1.0,0.13795750811448346
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,maintenance,1.0,0.07029205203335986
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,wtt,1.0,0.4206691208459642
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,ttw,1.0,1.5049289675334494
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,eol,1.0,-0.047785920126746824
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,production,1.0,0.1369494768958576
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,maintenance,1.0,0.15224204331067603
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,wtt,1.0,0.5204512282828281
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,ttw,1.0,1.861895943434343
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,eol,1.0,-0.05270060326229228
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,production,1.0,0.1489906998519059
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_trailer,production,1.0,0.30164387509811613
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,maintenance,1.0,0.059699440574074364
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,wtt,1.0,3.064537682868949
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,ttw,1.0,10.963275654207226
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,eol,1.0,-0.05477727487104367
+Autonomous pathway,Average,average_distance,AP-H,High autonomy,Truck,truck_trailer,eol,1.0,-0.22046901062107532
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,production,1.0,0.15625094372224316
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,maintenance,1.0,0.08054347890012016
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,wtt,1.0,0.45835762919133305
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,ttw,1.0,1.6397582790788534
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,eol,1.0,-0.05476665888153425
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,production,1.0,0.1494694982696029
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,maintenance,1.0,0.15915439356180872
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,wtt,1.0,0.55718614200542
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,ttw,1.0,1.9933138037940379
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,eol,1.0,-0.05787790628004583
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,production,1.0,0.15567703719620224
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_trailer,production,1.0,0.30164387509811613
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,maintenance,1.0,0.06367940327901266
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,wtt,1.0,3.7184233325537503
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,ttw,1.0,13.30252854181201
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,eol,1.0,-0.05844961002026944
+Autonomous pathway,Average,average_distance,AP-L,Low autonomy,Truck,truck_trailer,eol,1.0,-0.22046901062107532
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,production,1.0,0.14944366486087052
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,maintenance,1.0,0.07688241167738742
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,wtt,1.0,0.4379118634470973
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,ttw,1.0,1.566614272050179
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,eol,1.0,-0.05227573335395727
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,production,1.0,0.14606849464043387
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,maintenance,1.0,0.15731262228652754
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,wtt,1.0,0.5441452021164019
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,ttw,1.0,1.9466603005291
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,eol,1.0,-0.05649904156678062
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,production,1.0,0.15620831445775904
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_trailer,production,1.0,0.30164387509811613
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,maintenance,1.0,0.06367940327901266
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,wtt,1.0,3.3692575387845243
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,ttw,1.0,12.053400209172805
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,eol,1.0,-0.058446851428519395
+Autonomous pathway,Average,average_distance,AP-P,Partly autonomous,Truck,truck_trailer,eol,1.0,-0.22046901062107532
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,production,1.0,0.15065855007153808
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,maintenance,1.0,0.07676348163748331
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,wtt,1.0,0.6079822672525979
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,ttw,1.0,2.175035153269857
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Forwarder,forwarder_autonomous_high_diesel,eol,1.0,-0.05218532531158543
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,production,1.0,0.1369494768958576
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,maintenance,1.0,0.15224204331067603
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,wtt,1.0,0.5204512282828281
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,ttw,1.0,1.861895943434343
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Harvester,harvester_autonomous_high_diesel,eol,1.0,-0.05270060326229228
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,production,1.0,0.2076910668677026
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_trailer,production,1.0,0.42048757604003145
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,maintenance,1.0,0.08322023130677916
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,wtt,1.0,4.4662453506488955
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,ttw,1.0,15.97783547978619
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_autonomous_high_diesel,eol,1.0,-0.07635879735702124
+Autonomous pathway,Long,long_distance,AP-H,High autonomy,Truck,truck_trailer,eol,1.0,-0.30733088758339877
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,production,1.0,0.17063616870324758
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,maintenance,1.0,0.0879587049277507
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,wtt,1.0,0.6632914487562481
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,ttw,1.0,2.372901802592775
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Forwarder,forwarder_autonomous_low_diesel,eol,1.0,-0.05980874496883026
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,production,1.0,0.1494694982696029
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,maintenance,1.0,0.15915439356180872
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,wtt,1.0,0.55718614200542
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,ttw,1.0,1.9933138037940379
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Harvester,harvester_autonomous_low_diesel,eol,1.0,-0.05787790628004583
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,production,1.0,0.21701173277406188
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_trailer,production,1.0,0.42048757604003145
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,maintenance,1.0,0.0887682467272311
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,wtt,1.0,5.4201051695022935
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,ttw,1.0,19.39023539512088
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_autonomous_low_diesel,eol,1.0,-0.08147798402972353
+Autonomous pathway,Long,long_distance,AP-L,Low autonomy,Truck,truck_trailer,eol,1.0,-0.30733088758339877
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,production,1.0,0.16320217850435265
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,maintenance,1.0,0.08396058197648928
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,wtt,1.0,0.6335662924330047
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,ttw,1.0,2.266561102506805
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Forwarder,forwarder_autonomous_partly_diesel,eol,1.0,-0.05708849267194544
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,production,1.0,0.14606849464043387
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,maintenance,1.0,0.15731262228652754
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,wtt,1.0,0.5441452021164019
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,ttw,1.0,1.9466603005291
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Harvester,harvester_autonomous_partly_diesel,eol,1.0,-0.05649904156678062
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,production,1.0,0.21775232625650717
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_trailer,production,1.0,0.42048757604003145
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,maintenance,1.0,0.0887682467272311
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_trailer,maintenance,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,wtt,1.0,4.910951091996994
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_trailer,wtt,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,ttw,1.0,17.568754610806145
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_trailer,ttw,1.0,0.0
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_autonomous_partly_diesel,eol,1.0,-0.08147413858927531
+Autonomous pathway,Long,long_distance,AP-P,Partly autonomous,Truck,truck_trailer,eol,1.0,-0.30733088758339877
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,production,1.0,0.06575757575757572
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,maintenance,1.0,0.03616666666666665
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,wtt,1.0,0.9290398409090902
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,ttw,1.0,3.3236073181818155
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,eol,1.0,-0.08097703636363633
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,production,1.0,0.013805128205128204
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,maintenance,1.0,0.21357142857142858
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,wtt,1.0,0.1391043956043956
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,ttw,1.0,0.28336080586080586
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,eol,1.0,-0.0006923076923076923
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,rail,production,1.0,0.0251912523364486
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,rail,maintenance,1.0,0.0041061741308411216
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,rail,wtt,1.0,0.5327423999999998
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,rail,ttw,1.0,0.144
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,rail,eol,1.0,0.0013552893757009347
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Rail,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_diesel,production,1.0,0.052096741149475524
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_trailer,production,1.0,0.10248247399921508
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_diesel,maintenance,1.0,0.021634859281343656
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_trailer,maintenance,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_diesel,wtt,1.0,0.9086855277281332
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_trailer,wtt,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_diesel,ttw,1.0,3.2507904794781104
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_trailer,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_diesel,eol,1.0,-0.019860800820273476
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,truck_trailer,eol,1.0,-0.0749035916650314
+Harvesting in steep terrain,Short,short_distance,HST-C,Conventional,Truck,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,production,1.0,0.1583575757575757
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,maintenance,1.0,0.13097166666666663
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,wtt,1.0,1.3434002272727266
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,eol,1.0,-0.11431794107331374
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,rail,production,1.0,0.0251912523364486
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,rail,maintenance,1.0,0.0041061741308411216
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,rail,wtt,1.0,0.5327423999999998
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,rail,ttw,1.0,0.144
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,rail,eol,1.0,0.0013552893757009347
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Rail,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_bev,production,1.0,0.11894412935697114
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_trailer,production,1.0,0.10248247399921508
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_bev,maintenance,1.0,0.021008313756555944
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_trailer,maintenance,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_bev,wtt,1.0,1.1470276491033573
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_trailer,wtt,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_bev,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_trailer,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_bev,eol,1.0,-0.049661737737360295
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,truck_trailer,eol,1.0,-0.0749035916650314
+Harvesting in steep terrain,Short,short_distance,HST-E,Electrified,Truck,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,production,1.0,0.06949833737373733
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,maintenance,1.0,0.03403234074074072
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,wtt,1.0,0.6122722059142601
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,ttw,1.0,2.1903822577777756
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,eol,1.0,-0.07827779907955248
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,rail_intermodal_container,production,1.0,0.019123695301660942
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,intermodal_container,production,1.0,0.09401506920797532
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,production,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,rail_intermodal_container,maintenance,1.0,0.0031171623341707338
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,intermodal_container,maintenance,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,maintenance,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,rail_intermodal_container,wtt,1.0,0.4044262347820956
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,intermodal_container,wtt,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,wtt,0.5,0.03460516162823126
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,rail_intermodal_container,ttw,1.0,0.10931620574713365
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,intermodal_container,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,ttw,0.5,0.12379874723339071
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,rail_intermodal_container,eol,1.0,0.0010288548072293587
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,intermodal_container,eol,1.0,-0.04932889433751792
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,eol,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,production,1.0,0.03519655126709646
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,production,1.0,0.11032982655737052
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,production,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,maintenance,1.0,0.014616508001285907
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,maintenance,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,maintenance,0.5,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,wtt,1.0,0.657809783392276
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,wtt,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,wtt,0.5,0.03460516162823126
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,ttw,1.0,2.353291337769551
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,ttw,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,ttw,0.5,0.12379874723339071
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,eol,1.0,0.0
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,eol,1.0,-0.0806391566717087
+Harvesting in steep terrain,Short,short_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,eol,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,production,1.0,0.08767676767676766
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,maintenance,1.0,0.048222222222222215
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,wtt,1.0,1.2387197878787872
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,ttw,1.0,4.4314764242424225
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,eol,1.0,-0.1079693818181818
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,production,1.0,0.013805128205128204
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,maintenance,1.0,0.21357142857142858
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,wtt,1.0,0.1391043956043956
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,ttw,1.0,0.28336080586080586
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,eol,1.0,-0.0006923076923076923
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,rail,production,1.0,0.0503825046728972
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,rail,maintenance,1.0,0.008212348261682243
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,rail,wtt,1.0,1.0654847999999997
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,rail,ttw,1.0,0.288
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,rail,eol,1.0,0.0027105787514018695
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Rail,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_diesel,production,1.0,0.06417952815413752
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_trailer,production,1.0,0.1262512141875981
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_diesel,maintenance,1.0,0.02665262797098734
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_trailer,maintenance,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_diesel,wtt,1.0,1.2702970220609497
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_trailer,wtt,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_diesel,ttw,1.0,4.5444428676546655
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_trailer,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_diesel,eol,1.0,-0.024467112477366378
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,truck_trailer,eol,1.0,-0.09227596705749606
+Harvesting in steep terrain,Average,average_distance,HST-C,Conventional,Truck,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,production,1.0,0.21114343434343433
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,maintenance,1.0,0.1746288888888889
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,wtt,1.0,1.7912003030303028
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,eol,1.0,-0.15242392143108502
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,rail,production,1.0,0.0503825046728972
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,rail,maintenance,1.0,0.008212348261682243
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,rail,wtt,1.0,1.0654847999999997
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,rail,ttw,1.0,0.288
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,rail,eol,1.0,0.0027105787514018695
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Rail,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_bev,production,1.0,0.1465308180588942
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_trailer,production,1.0,0.1262512141875981
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_bev,maintenance,1.0,0.025880767864947547
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_trailer,maintenance,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_bev,wtt,1.0,1.5864511871967018
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_trailer,wtt,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_bev,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_trailer,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_bev,eol,1.0,-0.061179774876002894
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,truck_trailer,eol,1.0,-0.09227596705749606
+Harvesting in steep terrain,Average,average_distance,HST-E,Electrified,Truck,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,production,1.0,0.09266444983164981
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,maintenance,1.0,0.04537645432098764
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,wtt,1.0,0.8163629412190139
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,ttw,1.0,2.9205096770370353
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,eol,1.0,-0.10437039877273668
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,rail_intermodal_container,production,1.0,0.038247390603321885
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,intermodal_container,production,1.0,0.09401506920797532
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,production,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,rail_intermodal_container,maintenance,1.0,0.0062343246683414675
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,intermodal_container,maintenance,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,maintenance,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,rail_intermodal_container,wtt,1.0,0.8088524695641912
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,intermodal_container,wtt,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,wtt,0.5,0.03460516162823126
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,rail_intermodal_container,ttw,1.0,0.2186324114942673
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,intermodal_container,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,ttw,0.5,0.12379874723339071
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,rail_intermodal_container,eol,1.0,0.0020577096144587174
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,intermodal_container,eol,1.0,-0.04932889433751792
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,eol,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,production,1.0,0.044626746455019434
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,production,1.0,0.135918601692635
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,production,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,maintenance,1.0,0.01853270201620408
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,maintenance,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,maintenance,0.5,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,wtt,1.0,0.9466962541928919
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,wtt,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,wtt,0.5,0.03460516162823126
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,ttw,1.0,3.3867725149999233
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,ttw,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,ttw,0.5,0.12379874723339071
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,eol,1.0,0.0
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,eol,1.0,-0.09934178053649596
+Harvesting in steep terrain,Average,average_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,eol,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,production,1.0,0.2411111111111111
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,maintenance,1.0,0.13261111111111112
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,wtt,1.0,3.406479416666666
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,ttw,1.0,12.186560166666665
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Cable yarder,cable_yarder_diesel,eol,1.0,-0.2969158
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,production,1.0,0.013805128205128204
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,maintenance,1.0,0.21357142857142858
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,wtt,1.0,0.1391043956043956
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,ttw,1.0,0.28336080586080586
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Chainsaw,chainsaw_petrol,eol,1.0,-0.0006923076923076923
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,rail,production,1.0,0.1007650093457944
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,rail,maintenance,1.0,0.016424696523364486
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,rail,wtt,1.0,2.1309695999999994
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,rail,ttw,1.0,0.576
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,rail,eol,1.0,0.005421157502803739
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Rail,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_diesel,production,1.0,0.0791831703452797
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_trailer,production,1.0,0.15576573538069072
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_diesel,maintenance,1.0,0.03288337638923576
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_trailer,maintenance,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_diesel,wtt,1.0,1.6379747529140831
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_trailer,wtt,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_diesel,ttw,1.0,5.859797003382776
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_trailer,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_diesel,eol,1.0,-0.030186939525318427
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,truck_trailer,eol,1.0,-0.11384788620977236
+Harvesting in steep terrain,Long,long_distance,HST-C,Conventional,Truck,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,production,1.0,0.5806444444444445
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,maintenance,1.0,0.4802294444444445
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,wtt,1.0,4.9258008333333345
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Cable yarder,cable_yarder_electric,eol,1.0,-0.41916578393548387
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,rail,production,1.0,0.1007650093457944
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,rail,maintenance,1.0,0.016424696523364486
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,rail,wtt,1.0,2.1309695999999994
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,rail,ttw,1.0,0.576
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,rail,eol,1.0,0.005421157502803739
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Rail,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_bev,production,1.0,0.18078622671274036
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_trailer,production,1.0,0.15576573538069072
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,terminal_handling_logs,production,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_bev,maintenance,1.0,0.03193107380900349
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_trailer,maintenance,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,terminal_handling_logs,maintenance,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_bev,wtt,1.0,1.9511764821333928
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_trailer,wtt,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,terminal_handling_logs,wtt,0.5,0.09454066015624997
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_bev,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_trailer,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,terminal_handling_logs,ttw,0.5,0.3382158828124999
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_bev,eol,1.0,-0.07548214633267122
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,truck_trailer,eol,1.0,-0.11384788620977236
+Harvesting in steep terrain,Long,long_distance,HST-E,Electrified,Truck,terminal_handling_logs,eol,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,production,1.0,0.254827237037037
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,maintenance,1.0,0.12478524938271605
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,wtt,1.0,2.244998088352289
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,ttw,1.0,8.03140161185185
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Cable yarder,cable_yarder_recuperating,eol,1.0,-0.28701859662502593
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,rail_intermodal_container,production,1.0,0.07649478120664377
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,intermodal_container,production,1.0,0.09401506920797532
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,production,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,rail_intermodal_container,maintenance,1.0,0.012468649336682935
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,intermodal_container,maintenance,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,maintenance,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,rail_intermodal_container,wtt,1.0,1.6177049391283824
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,intermodal_container,wtt,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,wtt,0.5,0.03460516162823126
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,rail_intermodal_container,ttw,1.0,0.4372648229885346
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,intermodal_container,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,ttw,0.5,0.12379874723339071
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,rail_intermodal_container,eol,1.0,0.004115419228917435
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,intermodal_container,eol,1.0,-0.04932889433751792
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Rail,terminal_handling_intermodal_container,eol,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,production,1.0,0.0561745530995439
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,production,1.0,0.16769312739527062
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,production,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,maintenance,1.0,0.023328302782202617
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,maintenance,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,maintenance,0.5,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,wtt,1.0,1.2378196868828066
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,wtt,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,wtt,0.5,0.03460516162823126
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,ttw,1.0,4.428256344622998
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,ttw,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,ttw,0.5,0.12379874723339071
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_diesel_intermodal_container,eol,1.0,0.0
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,truck_trailer_intermodal_container,eol,1.0,-0.1225655182713841
+Harvesting in steep terrain,Long,long_distance,HST-I,Innovative,Truck,terminal_handling_intermodal_container,eol,0.5,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,production,1.0,0.23963720321428567
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,production,1.0,0.040875202657142846
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,maintenance,1.0,0.04309736057142856
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,maintenance,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,wtt,1.0,0.573122230912
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,wtt,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,eol,1.0,-0.058115293997142846
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,eol,1.0,-0.025707508071428572
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,production,1.0,0.8173770927981554
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,forest_winch,production,1.0,0.0474375
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,maintenance,1.0,0.14700052754182757
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,forest_winch,maintenance,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,wtt,1.0,0.4511434162162162
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,forest_winch,wtt,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,forest_winch,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,eol,1.0,-0.19822510619111972
+Motor-manual harvesting,Short,short_distance,MMH-E,Electrified,Tractor with winch,forest_winch,eol,1.0,-0.03279089861751152
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,production,1.0,0.013805128205128204
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,maintenance,1.0,0.21357142857142858
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,wtt,1.0,0.1391043956043956
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,ttw,1.0,0.28336080586080586
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,eol,1.0,-0.0006923076923076923
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,production,1.0,0.1273814002285714
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,production,1.0,0.040875202657142846
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,maintenance,1.0,0.04544537142857142
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,maintenance,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,wtt,1.0,0.3963475168319999
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,wtt,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,ttw,1.0,1.4179192855679996
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,eol,1.0,-0.02929772205257142
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,eol,1.0,-0.025707508071428572
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,production,1.0,0.4344844506563707
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,production,1.0,0.0474375
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,maintenance,1.0,0.15500934362934365
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,maintenance,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,wtt,1.0,0.3119920378378378
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,wtt,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,ttw,1.0,1.1161405297297295
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,ttw,1.0,0.0
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,eol,1.0,-0.09993142365096526
+Motor-manual harvesting,Short,short_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,eol,1.0,-0.03279089861751152
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,production,1.0,0.4990050767261903
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,production,1.0,0.08511588920476187
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,maintenance,1.0,0.08974316771428568
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,maintenance,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,wtt,1.0,1.060141440512
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,wtt,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,eol,1.0,-0.12101554496142854
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,eol,1.0,-0.05353165896428571
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,production,1.0,1.017888608510296
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,forest_winch,production,1.0,0.0474375
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,maintenance,1.0,0.18306136023166023
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,forest_winch,maintenance,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,wtt,1.0,0.6412210378378379
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,forest_winch,wtt,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,forest_winch,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,eol,1.0,-0.2468518867123552
+Motor-manual harvesting,Average,average_distance,MMH-E,Electrified,Tractor with winch,forest_winch,eol,1.0,-0.03279089861751152
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,production,1.0,0.013805128205128204
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,maintenance,1.0,0.21357142857142858
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,wtt,1.0,0.1391043956043956
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,ttw,1.0,0.28336080586080586
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,eol,1.0,-0.0006923076923076923
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,production,1.0,0.2652508230857142
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,production,1.0,0.08511588920476187
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,maintenance,1.0,0.09463251428571426
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,maintenance,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,wtt,1.0,0.7331497624319998
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,wtt,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,ttw,1.0,2.622817459967999
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,eol,1.0,-0.061007689309714265
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,eol,1.0,-0.05353165896428571
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,production,1.0,0.5410682251737452
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,production,1.0,0.0474375
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,maintenance,1.0,0.19303482625482624
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,maintenance,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,wtt,1.0,0.4434418216216216
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,wtt,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,ttw,1.0,1.5863975027027026
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,ttw,1.0,0.0
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,eol,1.0,-0.12444569178996139
+Motor-manual harvesting,Average,average_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,eol,1.0,-0.03279089861751152
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,production,1.0,0.028253663003663006
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,maintenance,1.0,0.22271978021978023
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,wtt,1.0,0.055209
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Chainsaw,chainsaw_electric,eol,1.0,-0.007242673992673993
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,production,1.0,0.7583729502380951
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,production,1.0,0.12935657575238094
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,maintenance,1.0,0.13638897485714285
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,maintenance,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,wtt,1.0,1.5471606501119999
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,wtt,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,tractor_electric_trailer,eol,1.0,-0.18391579592571428
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with trailer,forest_trailer,eol,1.0,-0.08135580985714286
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,production,1.0,1.3769550032979407
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,forest_winch,production,1.0,0.0474375
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,maintenance,1.0,0.24763736795366792
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,forest_winch,maintenance,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,wtt,1.0,0.9748266594594597
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,forest_winch,wtt,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,forest_winch,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,tractor_electric_winch,eol,1.0,-0.3339303904575289
+Motor-manual harvesting,Long,long_distance,MMH-E,Electrified,Tractor with winch,forest_winch,eol,1.0,-0.03279089861751152
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,production,1.0,0.013805128205128204
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,maintenance,1.0,0.21357142857142858
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,wtt,1.0,0.1391043956043956
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,ttw,1.0,0.28336080586080586
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Chainsaw,chainsaw_petrol,eol,1.0,-0.0006923076923076923
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,production,1.0,0.4031202459428571
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,production,1.0,0.12935657575238094
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,maintenance,1.0,0.14381965714285713
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,maintenance,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,wtt,1.0,1.069952008032
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,wtt,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,ttw,1.0,3.827715634368
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,tractor_diesel_trailer,eol,1.0,-0.09271765656685713
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with trailer,forest_trailer,eol,1.0,-0.08135580985714286
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,production,1.0,0.7319333309652509
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,production,1.0,0.0474375
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,maintenance,1.0,0.26112903474903476
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,maintenance,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,wtt,1.0,0.6741496054054054
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,wtt,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,ttw,1.0,2.4117464756756757
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,ttw,1.0,0.0
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,tractor_diesel_winch,eol,1.0,-0.1683446661220077
+Motor-manual harvesting,Long,long_distance,MMH-MC,Conventional,Tractor with winch,forest_winch,eol,1.0,-0.03279089861751152
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,production,1.0,0.15398173861737952
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,maintenance,1.0,0.08007050408103736
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,wtt,1.0,0.3328724919130434
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,ttw,1.0,1.1908396189565214
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,eol,1.0,-0.05444972751319244
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Harvester,harvester_diesel,production,1.0,0.16157407407407406
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Harvester,harvester_diesel,maintenance,1.0,0.16581851851851853
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Harvester,harvester_diesel,wtt,1.0,0.5681969066666666
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Harvester,harvester_diesel,ttw,1.0,2.0327044266666663
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Harvester,harvester_diesel,eol,1.0,-0.06286679166666667
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_diesel,production,1.0,0.09292606807255244
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_trailer,production,1.0,0.18280017415620092
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_diesel,maintenance,1.0,0.0385905598307942
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_diesel,wtt,1.0,2.1908753424166703
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_diesel,ttw,1.0,7.837779393997666
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_diesel,eol,1.0,-0.035426133924669076
+Partially automated harvesting,Short,short_distance,PAH-C,Conventional,Truck,truck_trailer,eol,1.0,-0.13360713365875196
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Forwarder,forwarder_electric,production,1.0,0.1922688340272069
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Forwarder,forwarder_electric,maintenance,1.0,0.1275446951817772
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Forwarder,forwarder_electric,wtt,1.0,0.4813367488695651
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Forwarder,forwarder_electric,ttw,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Forwarder,forwarder_electric,eol,1.0,-0.0940501460581793
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Harvester,harvester_electric,production,1.0,0.19536984427609427
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Harvester,harvester_electric,maintenance,1.0,0.207017319023569
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Harvester,harvester_electric,wtt,1.0,0.821618
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Harvester,harvester_electric,ttw,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Harvester,harvester_electric,eol,1.0,-0.096580232561625
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_bev,production,1.0,0.21216317983774036
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_trailer,production,1.0,0.18280017415620092
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_bev,maintenance,1.0,0.0374729772180944
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_bev,wtt,1.0,3.028909519858965
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_bev,ttw,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_bev,eol,1.0,-0.08858270056359656
+Partially automated harvesting,Short,short_distance,PAH-E,Electrified,Truck,truck_trailer,eol,1.0,-0.13360713365875196
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Forwarder,forwarder_pully,production,1.0,0.053720885668490474
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Forwarder,forwarder_pully,maintenance,1.0,0.02793486054761505
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Forwarder,forwarder_pully,wtt,1.0,0.16025357523091716
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Forwarder,forwarder_pully,ttw,1.0,0.5733015226570839
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Forwarder,forwarder_pully,eol,1.0,-0.018996327828750232
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Harvester,harvester_diesel,production,1.0,0.16157407407407406
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Harvester,harvester_diesel,maintenance,1.0,0.16581851851851853
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Harvester,harvester_diesel,wtt,1.0,0.5681969066666666
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Harvester,harvester_diesel,ttw,1.0,2.0327044266666663
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Harvester,harvester_diesel,eol,1.0,-0.06286679166666667
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_efuel,production,1.0,0.09292606807255244
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_trailer,production,1.0,0.18280017415620092
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_efuel,maintenance,1.0,0.0385905598307942
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_efuel,wtt,1.0,-3.932063845150428
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_efuel,ttw,1.0,8.356029823294815
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_efuel,eol,1.0,0.0
+Partially automated harvesting,Short,short_distance,PAH-I,Innovative,Truck,truck_trailer,eol,1.0,-0.13360713365875196
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,production,1.0,0.16263587085601186
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,maintenance,1.0,0.08457065284512617
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,wtt,1.0,0.4760025279130434
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,ttw,1.0,1.7028822829565216
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,eol,1.0,-0.05750992897920889
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Harvester,harvester_diesel,production,1.0,0.16157407407407406
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Harvester,harvester_diesel,maintenance,1.0,0.16581851851851853
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Harvester,harvester_diesel,wtt,1.0,0.5681969066666666
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Harvester,harvester_diesel,ttw,1.0,2.0327044266666663
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Harvester,harvester_diesel,eol,1.0,-0.06286679166666667
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_diesel,production,1.0,0.15334000309586246
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_trailer,production,1.0,0.30164387509811613
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_diesel,maintenance,1.0,0.06367940327901266
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_diesel,wtt,1.0,3.895534687236669
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_diesel,ttw,1.0,13.936138176874843
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_diesel,eol,1.0,-0.05845769221013362
+Partially automated harvesting,Average,average_distance,PAH-C,Conventional,Truck,truck_trailer,eol,1.0,-0.22046901062107532
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Forwarder,forwarder_electric,production,1.0,0.20307479017486207
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Forwarder,forwarder_electric,maintenance,1.0,0.13471300402378797
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Forwarder,forwarder_electric,wtt,1.0,0.6883041248695653
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Forwarder,forwarder_electric,ttw,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Forwarder,forwarder_electric,eol,1.0,-0.09933598325133271
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Harvester,harvester_electric,production,1.0,0.19536984427609427
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Harvester,harvester_electric,maintenance,1.0,0.207017319023569
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Harvester,harvester_electric,wtt,1.0,0.821618
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Harvester,harvester_electric,ttw,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Harvester,harvester_electric,eol,1.0,-0.096580232561625
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_bev,production,1.0,0.35009662334735575
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_trailer,production,1.0,0.30164387509811613
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_bev,maintenance,1.0,0.06183524776005244
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_bev,wtt,1.0,5.169257079284716
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_bev,ttw,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_bev,eol,1.0,-0.1461728862568096
+Partially automated harvesting,Average,average_distance,PAH-E,Electrified,Truck,truck_trailer,eol,1.0,-0.22046901062107532
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Forwarder,forwarder_pully,production,1.0,0.056740124525812306
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Forwarder,forwarder_pully,maintenance,1.0,0.0295048647534224
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Forwarder,forwarder_pully,wtt,1.0,0.22916014020451606
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Forwarder,forwarder_pully,ttw,1.0,0.8198123325626349
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Forwarder,forwarder_pully,eol,1.0,-0.02006396568343712
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Harvester,harvester_diesel,production,1.0,0.16157407407407406
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Harvester,harvester_diesel,maintenance,1.0,0.16581851851851853
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Harvester,harvester_diesel,wtt,1.0,0.5681969066666666
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Harvester,harvester_diesel,ttw,1.0,2.0327044266666663
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Harvester,harvester_diesel,eol,1.0,-0.06286679166666667
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_efuel,production,1.0,0.15334000309586246
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_trailer,production,1.0,0.30164387509811613
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_efuel,maintenance,1.0,0.06367940327901266
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_efuel,wtt,1.0,-6.991493675909719
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_efuel,ttw,1.0,14.857624892671012
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_efuel,eol,1.0,0.0
+Partially automated harvesting,Average,average_distance,PAH-I,Innovative,Truck,truck_trailer,eol,1.0,-0.22046901062107532
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,production,1.0,0.17760892341180426
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,maintenance,1.0,0.09235664017413822
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,wtt,1.0,0.6906975819130434
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,ttw,1.0,2.4709462789565215
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Forwarder,forwarder_diesel,eol,1.0,-0.06280457390934209
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Harvester,harvester_diesel,production,1.0,0.16157407407407406
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Harvester,harvester_diesel,maintenance,1.0,0.16581851851851853
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Harvester,harvester_diesel,wtt,1.0,0.5681969066666666
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Harvester,harvester_diesel,ttw,1.0,2.0327044266666663
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Harvester,harvester_diesel,eol,1.0,-0.06286679166666667
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_diesel,production,1.0,0.2137539381191725
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_trailer,production,1.0,0.42048757604003145
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_diesel,maintenance,1.0,0.0887682467272311
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_diesel,wtt,1.0,5.6794524880587325
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_diesel,ttw,1.0,20.318041295308706
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_diesel,eol,1.0,-0.08148925049559816
+Partially automated harvesting,Long,long_distance,PAH-C,Conventional,Truck,truck_trailer,eol,1.0,-0.30733088758339877
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Forwarder,forwarder_electric,production,1.0,0.2217708471396674
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Forwarder,forwarder_electric,maintenance,1.0,0.14711534108866978
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Forwarder,forwarder_electric,wtt,1.0,0.9987551888695649
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Forwarder,forwarder_electric,ttw,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Forwarder,forwarder_electric,eol,1.0,-0.10848133900879865
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Harvester,harvester_electric,production,1.0,0.19536984427609427
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Harvester,harvester_electric,maintenance,1.0,0.207017319023569
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Harvester,harvester_electric,wtt,1.0,0.821618
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Harvester,harvester_electric,ttw,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Harvester,harvester_electric,eol,1.0,-0.096580232561625
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_bev,production,1.0,0.4880300668569712
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_trailer,production,1.0,0.42048757604003145
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_bev,maintenance,1.0,0.08619751830201049
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_bev,wtt,1.0,7.238724047800306
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_bev,ttw,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_bev,eol,1.0,-0.20376307195002263
+Partially automated harvesting,Long,long_distance,PAH-E,Electrified,Truck,truck_trailer,eol,1.0,-0.30733088758339877
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Forwarder,forwarder_pully,production,1.0,0.06196389749837722
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Forwarder,forwarder_pully,maintenance,1.0,0.032221226699156155
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Forwarder,forwarder_pully,wtt,1.0,0.3325199876649143
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Forwarder,forwarder_pully,ttw,1.0,1.1895785474209613
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Forwarder,forwarder_pully,eol,1.0,-0.0219111523531091
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Harvester,harvester_diesel,production,1.0,0.16157407407407406
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Harvester,harvester_diesel,maintenance,1.0,0.16581851851851853
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Harvester,harvester_diesel,wtt,1.0,0.5681969066666666
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Harvester,harvester_diesel,ttw,1.0,2.0327044266666663
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Harvester,harvester_diesel,eol,1.0,-0.06286679166666667
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_efuel,production,1.0,0.2137539381191725
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_trailer,production,1.0,0.42048757604003145
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_efuel,maintenance,1.0,0.0887682467272311
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_trailer,maintenance,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_efuel,wtt,1.0,-10.19317227054637
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_trailer,wtt,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_efuel,ttw,1.0,21.661512844384827
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_trailer,ttw,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_efuel,eol,1.0,0.0
+Partially automated harvesting,Long,long_distance,PAH-I,Innovative,Truck,truck_trailer,eol,1.0,-0.30733088758339877

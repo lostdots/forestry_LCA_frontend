@@ -5,6 +5,7 @@ from helper_functions import (
 )
 
 import pandas as pd
+from pathlib import Path
 from sensitivity_analysis import save_sensitivity_analysis
 
 
@@ -34,15 +35,17 @@ def main():
     machine_results_df = pd.DataFrame(machine_results)
     print(results_df)
 
-    results_df.to_csv("results_pathways.csv", sep=";", decimal=",", index=False)
+    results_dir = Path("Results")
+    results_dir.mkdir(parents=True, exist_ok=True)
+    results_df.to_csv(results_dir / "results_pathways.csv", sep=";", decimal=",", index=False)
     plot_use_case_diagrams(
         results_df,
         machine_results_df,
-        output_dir="use_cases_results",
+        output_dir=results_dir / "use_cases_results",
     )
     save_sensitivity_analysis(
         stream,
-        output_dir="use_cases_results",
+        output_dir=results_dir / "sensitivity_analysis",
     )
 
 

@@ -22,25 +22,25 @@ forwarder_electric;machine_body;brass;Brass;84,129;0,743;;brass_eol_credit;0,9
 forwarder_electric;cabin;glass;Glass;35,054;0,31;;glass_eol_credit;0,9
 forwarder_electric;battery_or_electrical;lead;Lead;26,29;0,232;;lead_eol_credit;0,9
 forwarder_electric;battery;lfp_battery_pack;LFP battery pack;1400;12,365;lfp_battery_prod_energy;li_ion_battery_eol_credit;
-harvester_electric;machine_body;steel;Steel total;18812,15625;85,5098011364;steel_heavy_plate_a1a3;steel_eol_credit;0,9
-harvester_electric;tyres;rubber;Rubber/tyres;950,721875;4,3214630682;;rubber_eol_credit;0,9
-harvester_electric;machine_body;plastics;Plastics;202,28125;0,9194602273;;plastics_eol_credit;0,9
-harvester_electric;machine_body;aluminium;Aluminium;161,825;0,7355681818;;aluminium_eol_credit;0,9
-harvester_electric;cabin;glass;Glass;60,684375;0,2758380682;;glass_eol_credit;0,9
-harvester_electric;electrical;copper;Copper;40,45625;0,1838920455;;copper_eol_credit;0,9
-harvester_electric;battery;lfp_battery_pack;LFP battery pack;1771,875;8,0539772727;lfp_battery_prod_energy;li_ion_battery_eol_credit;
+harvester_electric;machine_body;steel;Steel total;18498,545751634;84,084298871;steel_heavy_plate_a1a3;steel_eol_credit;0,9
+harvester_electric;tyres;rubber;Rubber/tyres;933,218954248;4,241904337;;rubber_eol_credit;0,9
+harvester_electric;machine_body;plastics;Plastics;208,104575163;0,945929887;;plastics_eol_credit;0,9
+harvester_electric;machine_body;aluminium;Aluminium;156,078431373;0,709447415;;aluminium_eol_credit;0,9
+harvester_electric;cabin;glass;Glass;65,032679739;0,29560309;;glass_eol_credit;0,9
+harvester_electric;electrical;copper;Copper;39,019607843;0,177361854;;copper_eol_credit;0,9
+harvester_electric;battery;lfp_battery_pack;LFP battery pack;2100;9,545454545;lfp_battery_prod_energy;li_ion_battery_eol_credit;
 rail_rnoos_wagon;wagon_body;steel;Steel/hot-rolled strip proxy;24900;100;steel_hot_rolled_strip_a1a3;steel_eol_credit;0,9
 forest_winch;winch;steel;Steel winch body;684;90,1;steel_hot_rolled_strip_a1a3;steel_eol_credit;1
 forest_winch;wire_rope;steel;Steel wire rope;75;9,9;steel_hot_rolled_strip_a1a3;steel_eol_credit;1
-tractor_electric;body_without_engine;mixed_tractor_body;Tractor body without engine;3469;;tractor_body_production_factor;tractor_eol_recovery_share;
+tractor_electric;body_without_engine;mixed_tractor_body;Tractor body without engine;3414;;tractor_body_production_factor;tractor_eol_recovery_share;
 tractor_electric;battery;li_ion_battery_pack;Lithium-ion battery pack;1227,5;;li_ion_battery_prod_mass;li_ion_battery_eol_credit;
 tractor_diesel;body;mixed_tractor_body;Conventional tractor body;3600;;tractor_body_production_factor;tractor_eol_recovery_share;
 chainsaw_petrol;saw_body;unalloyed_steel;Unalloyed steel;5,4;77,1;;steel_chainsaw_eol_credit;0,9
 chainsaw_petrol;chain_and_bar;high_alloy_steel;High-alloy steel;1,6;22,9;;steel_chainsaw_eol_credit;0,9
-chainsaw_electric;saw_body;pa6_gf30;PA6 GF30 body proxy;4,1;;pa6_gf30_prod_factor;plastics_eol_credit;
+chainsaw_electric;saw_body;pa6_gf30;PA6 GF30 body proxy;4;;pa6_gf30_prod_factor;plastics_eol_credit;
 chainsaw_electric;batteries_over_lifetime;li_ion_battery_pack;Lithium-ion battery packs over saw lifetime;3,8;;li_ion_nmc_prod_energy_peiseler;;
 chainsaw_electric;charger;charger_mixed;Battery charger;1;;tractor_body_production_factor;;
-forest_trailer_loader_crane;trailer_and_crane;steel;Steel share assumption;3469,5;90;semi_trailer_prod_factor;steel_eol_credit;0,85
+forest_trailer_loader_crane;trailer_and_crane;steel;Steel share assumption;3469,5;90;semi_trailer_prod_factor;steel_eol_credit;0,9
 forest_trailer_loader_crane;trailer_and_crane;other_materials;Other materials;385,5;10;;;
 cable_yarder_diesel;machine_body;aluminium_alloy;Aluminium alloy;379;;;aluminium_eol_credit;0,9
 cable_yarder_diesel;machine_body;cast_iron;Cast iron;4381;;;steel_eol_credit;0,9

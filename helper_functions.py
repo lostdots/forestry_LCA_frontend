@@ -23,7 +23,7 @@ from pathways import PATHWAY_STEPS, TRANSPORT_PATHWAY_GROUPS
 def plot_use_case_diagrams(
     results_df,
     machine_results_df,
-    output_dir="use_cases_results",
+    output_dir="Results/use_cases_results",
     use_case_col="use_case",
     pathway_col="pathway_id",
 ):

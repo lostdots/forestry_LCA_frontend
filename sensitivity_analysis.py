@@ -14,9 +14,7 @@ import streamlit as st
 from helper_functions import DataStream, _create_machine_from_row
 from pathways import PATHWAY_STEPS
 
-# ============================================================
-# CONFIGURATION
-# ============================================================
+# Configuration
 
 DEFAULT_LOW_CHANGE_PERCENT = -25.0
 DEFAULT_HIGH_CHANGE_PERCENT = 25.0
@@ -57,10 +55,10 @@ MACHINE_DISPLAY_NAMES = {
 
 PARAMETER_DISPLAY_NAMES = {
     "Diesel WTT emission factor": "Diesel WTT factor",
-    "E-fuel WTT emission factor": "E-fuel WTT factor",
+    "E-fuel net fuel-cycle emission factor": "E-fuel net fuel-cycle factor (WTW)",
     "Fuel consumption": "Gasoline-mix consumption",
     "Lithium-ion battery production factor": ("Li-ion battery production factor"),
-    "Autonomous energy saving": "Fuel savings due to autonomy",
+    "Autonomous energy saving": "Autonomous fuel saving",
 }
 
 MACHINE_PARAMETER_DISPLAY_NAMES = {
@@ -82,8 +80,9 @@ MACHINE_PARAMETER_DISPLAY_NAMES = {
 PARAMETER_CHANGE_PERCENT = {
     "Productivity": 25.0,
     "Diesel consumption": 25.0,
+    "E-fuel consumption": 25.0,
     "Load volume": 25.0,
-    "E-fuel WTT emission factor": 25.0,
+    "E-fuel net fuel-cycle emission factor": 25.0,
     "Electricity mix": 50.0,
     "Electricity consumption": 25.0,
     "Diesel WTT emission factor": 25.0,
@@ -158,7 +157,6 @@ MACHINE_PARAMETER_SETTINGS = [
 EMISSION_FACTOR_SETTINGS = [
     ("diesel_wtt", "Diesel WTT emission factor", "g CO₂e/kWh"),
     ("electricity_mix", "Electricity mix", "kg CO₂e/kWh"),
-    ("efuel_wtt_2030_de", "E-fuel WTT emission factor", "kg CO₂e/l"),
     (
         "chainsaw_fuel_mix_wtt_ecoinvent",
         "Chainsaw fuel WTT emission factor",
@@ -187,9 +185,7 @@ EMISSION_FACTOR_SETTINGS = [
 ]
 
 
-# ============================================================
-# COPY DATA, CHANGE ONE VALUE AND RUN THE MODEL
-# ============================================================
+# Recalculate with modified inputs
 
 
 def calculate_pathway_total(use_case_row, stream, changes=None):
@@ -207,6 +203,11 @@ def calculate_pathway_total(use_case_row, stream, changes=None):
     for change in changes:
         if change["data_source"] == "emission_factors":
             emission_factors[change["parameter_name"]] = change["new_value"]
+        elif change["data_source"] == "efuel_net_factor":
+            # Keep combustion fixed; assign a change in net fuel-cycle emissions to WTT.
+            emission_factors["efuel_wtt_2030_de"] = (
+                change["new_value"] - emission_factors["efuel_ttw_2030_de"]
+            )
 
     totals = dict.fromkeys(
         ["production", "maintenance", "wtt", "ttw", "eol"],
@@ -263,9 +264,7 @@ def calculate_pathway_total(use_case_row, stream, changes=None):
     return totals
 
 
-# ============================================================
-# FIND PARAMETERS AND RUN LOW/HIGH CALCULATIONS
-# ============================================================
+# Parameters and low/high calculations
 
 
 def get_sensitivity_parameters(use_case_row, stream):
@@ -302,11 +301,16 @@ def get_sensitivity_parameters(use_case_row, stream):
                 continue
 
             added_names.add(name)
+            parameter_label = (
+                "E-fuel consumption"
+                if machine_id == "truck_efuel" and name == "diesel_l_h"
+                else label
+            )
             parameters.append(
                 {
                     "parameter_id": f"{machine_id}.{name}",
                     "parameter_name": name,
-                    "parameter_label": label,
+                    "parameter_label": parameter_label,
                     "unit": unit,
                     "data_source": "machine",
                     "machine_id": machine_id,
@@ -316,9 +320,26 @@ def get_sensitivity_parameters(use_case_row, stream):
             )
 
     factors = stream.get_all_emission_factors()
+    if "truck_efuel" in PATHWAY_STEPS[use_case_row["pathway_id"]]:
+        net_factor = (
+            float(factors["efuel_wtt_2030_de"])
+            + float(factors["efuel_ttw_2030_de"])
+        )
+        parameters.append(
+            {
+                "parameter_id": "efuel_net_2030_de",
+                "parameter_name": "efuel_net_2030_de",
+                "parameter_label": "E-fuel net fuel-cycle emission factor",
+                "unit": "kg CO₂e/l",
+                "data_source": "efuel_net_factor",
+                "machine_id": "All machines",
+                "change_time": "before_use_case",
+                "baseline_value": net_factor,
+            }
+        )
     for name, label, unit in EMISSION_FACTOR_SETTINGS:
         baseline = float(factors.get(name, 0.0))
-        if baseline > 0:
+        if baseline != 0:
             parameters.append(
                 {
                     "parameter_id": name,
@@ -350,6 +371,8 @@ def get_low_and_high_values(parameter, low_percent, high_percent):
     baseline = parameter["baseline_value"]
     low_value = baseline * (1 + low_percent / 100)
     high_value = baseline * (1 + high_percent / 100)
+    if parameter["data_source"] == "emission_factors" and baseline < 0:
+        return min(low_value, high_value), max(low_value, high_value)
     if parameter["unit"] == "share":
         return (
             min(max(low_value, 0.0), 1.0),
@@ -486,9 +509,7 @@ def run_grouped_sensitivity_analysis(
     )
 
 
-# ============================================================
-# TORNADO CHART AND STREAMLIT PAGE
-# ============================================================
+# Tornado chart and Streamlit page
 
 
 def get_parameter_display_name(machine_id, parameter_label):
@@ -665,9 +686,7 @@ def show_sensitivity_analysis_page(
     )
 
 
-# ============================================================
-# SAVE CSV FILES AND PNG IMAGES IN USE-CASE RESULT FOLDERS
-# ============================================================
+# Save CSV files and PNG images
 
 
 def save_tornado_png(results, output_path, x_axis_range):
@@ -772,7 +791,7 @@ def save_compact_tornado_png(
                 textcoords="offset points",
                 va="center",
                 ha="right" if is_left_endpoint else "left",
-                fontsize=9,
+                fontsize=14,
                 color="#294f78" if value >= 0 else "#b23a3a",
             )
 
@@ -780,11 +799,11 @@ def save_compact_tornado_png(
     axis.set_xticks([])
     axis.tick_params(axis="y", length=0, pad=-12)
     for label in axis.get_yticklabels():
-        label.set_fontsize(10.5)
+        label.set_fontsize(14)
         label.set_fontweight("semibold")
     axis.set_title(
         str(plot.iloc[0]["variant"]),
-        fontsize=12,
+        fontsize=18,
         fontweight="semibold",
         pad=7,
     )
@@ -817,7 +836,7 @@ def get_centered_x_axis(results):
 
 def save_sensitivity_analysis(
     stream,
-    output_dir="use_cases_results",
+    output_dir="Results/sensitivity_analysis",
     low_percent=DEFAULT_LOW_CHANGE_PERCENT,
     high_percent=DEFAULT_HIGH_CHANGE_PERCENT,
 ):
@@ -833,7 +852,7 @@ def save_sensitivity_analysis(
             continue
         diagram_top_n = 6 if group_name == "Harvesting in steep terrain" else TOP_MACHINE_DRIVERS
 
-        sensitivity_folder = output_root / group_config["directory"] / "sensitivity_analysis"
+        sensitivity_folder = output_root / group_config["directory"]
         sensitivity_folder.mkdir(parents=True, exist_ok=True)
         machines_folder = sensitivity_folder / "Machines"
         grouped_folder = sensitivity_folder / "Grouped"

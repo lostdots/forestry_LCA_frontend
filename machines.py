@@ -363,10 +363,18 @@ class Forwarder(Machine):
     def calculate_eol_emissions(self, materials: list[dict], emission_factors: dict):
         super().calculate_eol_emissions(materials, emission_factors)
 
-    def _eol_share_basis_mass_kg(self, row: dict):
-        if self.electric and row.get("machine_id") == self.machine_id:
+    def _machine_body_mass_kg(self):
+        if self.electric:
             return max(0.0, self.mass_kg - self.battery_mass)
-        return super()._eol_share_basis_mass_kg(row)
+        return self.mass_kg
+
+    def _eol_material_mass_kg(self, row: dict):
+        if self.electric and row.get("machine_id") == self.machine_id:
+            mass_kg = _to_float(row.get("mass_kg"))
+            if row.get("component") == "battery":
+                mass_kg *= self.number_of_batteries_over_lifetime
+            return mass_kg
+        return super()._eol_material_mass_kg(row)
 
     def _material_model_ids(self):
         model_ids = super()._material_model_ids()
@@ -376,7 +384,7 @@ class Forwarder(Machine):
 
     def calculate_production_emissions(self, materials: list[dict], emission_factors: dict):
         if self.electric:
-            emission_housing = (self.mass_kg - self.engine_mass_ICE_kg) * self.production_factor
+            emission_housing = self._machine_body_mass_kg() * self.production_factor
             initial_batteries = min(self.number_of_batteries_over_lifetime, 1.0)
             emission_battery = self.battery_capacity * _factor(emission_factors, "lfp_battery_prod_energy") * initial_batteries
             self.production_emission = self._divide_by_production_output(emission_housing + emission_battery)
@@ -386,7 +394,7 @@ class Forwarder(Machine):
 
     def calculate_maintenance_emissions(self, materials: list[dict], emission_factors: dict):
         if self.electric:
-            emission_housing = (self.mass_kg - self.engine_mass_ICE_kg) * self.production_factor
+            emission_housing = self._machine_body_mass_kg() * self.production_factor
             replacement_batteries = max(self.number_of_batteries_over_lifetime - 1.0, 0.0)
             emission_battery = self.battery_capacity * _factor(emission_factors, "lfp_battery_prod_energy") * replacement_batteries
             maintenance_total = emission_housing * self.maintenance_factor_percentage + emission_battery
@@ -635,6 +643,8 @@ class Tractor(Machine):
 
 
 class Harvester(Machine):
+    CHAIN_OIL_EMISSION_KGCO2E_M3 = 0.0818
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.type = "harvester"
@@ -663,7 +673,10 @@ class Harvester(Machine):
             replacement_batteries = max(self.number_of_batteries_over_lifetime - 1.0, 0.0)
             emission_battery = self.battery_capacity * _factor(emission_factors, "lfp_battery_prod_energy") * replacement_batteries
             maintenance_total = emission_housing * self.maintenance_factor_percentage + emission_battery
-            self.maintenance_emission = self._divide_by_production_output(maintenance_total)
+            self.maintenance_emission = (
+                self._divide_by_production_output(maintenance_total)
+                + self.CHAIN_OIL_EMISSION_KGCO2E_M3
+            )
             return
 
         maintenance_total = (
@@ -671,8 +684,9 @@ class Harvester(Machine):
             * self.production_factor
             * self.maintenance_factor_percentage
         )
-        self.maintenance_emission = self._divide_by_production_output(
-            maintenance_total
+        self.maintenance_emission = (
+            self._divide_by_production_output(maintenance_total)
+            + self.CHAIN_OIL_EMISSION_KGCO2E_M3
         )
 
     def apply_use_case_to_machine(self, use_case_row: dict):
@@ -688,7 +702,6 @@ class Harvester(Machine):
         diesel_ttw = _factor(emission_factors, "diesel_ttw")
 
         emission = 0
-        emission_chain_oil_wtt = 0
         match self.electric:
             case True:
                 if mode == "wtt":
@@ -702,7 +715,6 @@ class Harvester(Machine):
 
                 if mode == "wtt":
                     emission_factor = diesel_wtt
-                    emission_chain_oil_wtt = 0.0818
                 elif mode == "ttw":
                     emission_factor = diesel_ttw
 
@@ -716,7 +728,7 @@ class Harvester(Machine):
         relocation = self._calculate_relocation_emission(emission_factors, mode)
 
         if mode == "wtt":
-            self.wtt_emission = emission + relocation + emission_chain_oil_wtt
+            self.wtt_emission = emission + relocation
         elif mode == "ttw":
             self.ttw_emission = emission + relocation
 
@@ -813,8 +825,10 @@ class ForestTrailer(Machine):
         return model_ids
 
     def calculate_production_emissions(self, materials: list[dict], emission_factors: dict):
-        loader_crane_emissions = 6768.0
-        weight_crane = 3000
+        loader_crane_reference_emissions = 6768.0
+        loader_crane_mass_ratio = 0.51  # 1310 kg / approx. 2554 kg = approx. 51%
+        loader_crane_emissions = loader_crane_reference_emissions * loader_crane_mass_ratio
+        weight_crane = 1310
         production_total = (self.mass_kg - weight_crane) * self.production_factor + loader_crane_emissions
         self.production_emission = self._divide_by_production_output(production_total)
 
@@ -1055,12 +1069,14 @@ class Truck(Machine):
 
         if self.machine_id == "truck_efuel":
             if mode == "wtt":
-                # Labunski et al. (2024), Table A2, p. 13:
-                # mean of all eight German 2030 scenarios = 1.28075 kg CO2e/l.
+                # Germany 2030 DAC scenarios 1, 3 and 4: 1.403 kg CO2e/l net.
+                # Allocate the assumed 2.65 kg CO2/l combustion to TTW and
+                # the balancing atmospheric CO2 uptake to WTT.
                 efuel_wtt_2030_de = _factor(emission_factors, "efuel_wtt_2030_de")
                 self.wtt_emission = self.consumption_l_m3 * efuel_wtt_2030_de
             elif mode == "ttw":
-                self.ttw_emission = 0
+                efuel_ttw_2030_de = _factor(emission_factors, "efuel_ttw_2030_de")
+                self.ttw_emission = self.consumption_l_m3 * efuel_ttw_2030_de
             return
 
         if mode == "ttw" and self.ttw_zero:
